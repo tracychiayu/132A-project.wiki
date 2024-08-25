@@ -1,4 +1,4 @@
-Date: Aug.25
+## Date: Aug.25
 
 ### Topics covered:
 * `git add`, `git commit`, `git push`, `git fetch`, `git pull`
